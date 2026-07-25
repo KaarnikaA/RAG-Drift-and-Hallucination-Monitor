@@ -1,0 +1,77 @@
+[
+  {
+    "id": "q01",
+    "question": "What are JPMorgan Chase's main business segments?",
+    "ground_truth": "JPMorgan Chase operates through four main segments: Consumer & Community Banking (CCB), Corporate & Investment Bank (CIB), Commercial Banking (CB), and Asset & Wealth Management (AWM)."
+  },
+  {
+    "id": "q02",
+    "question": "What is Consumer & Community Banking (CCB) responsible for?",
+    "ground_truth": "CCB serves consumers and small businesses through banking, credit cards, mortgages, auto loans, and payments products."
+  },
+  {
+    "id": "q03",
+    "question": "What does the Corporate & Investment Bank (CIB) segment do?",
+    "ground_truth": "CIB provides investment banking, market-making, prime brokerage, and treasury services to corporations, institutions, and governments."
+  },
+  {
+    "id": "q04",
+    "question": "What risks does JPMorgan Chase identify related to cybersecurity?",
+    "ground_truth": "JPMorgan Chase identifies risks from cyberattacks, data breaches, and system failures that could disrupt operations, damage reputation, or expose customer data."
+  },
+  {
+    "id": "q05",
+    "question": "What risks does JPMorgan Chase identify related to interest rate changes?",
+    "ground_truth": "JPMorgan Chase identifies risk that changes in interest rates can affect net interest income, the value of investment securities, and demand for loans."
+  },
+  {
+    "id": "q06",
+    "question": "What competitive risks does JPMorgan Chase face?",
+    "ground_truth": "JPMorgan Chase faces competition from other banks, fintech companies, and non-bank financial institutions, which could pressure margins and market share."
+  },
+  {
+    "id": "q07",
+    "question": "What regulatory risks are discussed in the filing?",
+    "ground_truth": "JPMorgan Chase discusses risks from changes in banking regulations, capital requirements, and increased regulatory scrutiny that could affect operations and profitability."
+  },
+  {
+    "id": "q08",
+    "question": "How does JPMorgan Chase describe its capital position?",
+    "ground_truth": "JPMorgan Chase describes maintaining capital ratios above regulatory minimums, including common equity tier 1 (CET1) capital ratio requirements."
+  },
+  {
+    "id": "q09",
+    "question": "What does the MD&A section say about net income drivers?",
+    "ground_truth": "The MD&A section attributes net income results to factors such as net interest income, noninterest revenue, credit costs, and expense levels across segments."
+  },
+  {
+    "id": "q10",
+    "question": "What credit risk factors does JPMorgan Chase mention?",
+    "ground_truth": "JPMorgan Chase identifies credit risk from borrower defaults, deterioration in loan portfolios, and economic downturns affecting consumer and commercial credit quality."
+  },
+  {
+    "id": "q11",
+    "question": "What does JPMorgan Chase say about climate-related risks?",
+    "ground_truth": "JPMorgan Chase discusses climate-related risks including physical risks to operations and transition risks from shifting to a lower-carbon economy affecting clients and portfolios."
+  },
+  {
+    "id": "q12",
+    "question": "What is Asset & Wealth Management (AWM) responsible for?",
+    "ground_truth": "AWM provides investment management and wealth management services to institutional and individual clients."
+  },
+  {
+    "id": "q13",
+    "question": "What does JPMorgan Chase say about liquidity risk?",
+    "ground_truth": "JPMorgan Chase identifies liquidity risk as the risk of being unable to meet financial obligations, and describes maintaining liquidity buffers and access to funding sources to manage it."
+  },
+  {
+    "id": "q14",
+    "question": "What does the filing say about operational risk?",
+    "ground_truth": "JPMorgan Chase identifies operational risk from inadequate or failed internal processes, people, systems, or external events, including fraud and third-party failures."
+  },
+  {
+    "id": "q15",
+    "question": "What does JPMorgan Chase say about competition from fintech and technology companies?",
+    "ground_truth": "JPMorgan Chase notes increasing competition from fintech firms and technology companies offering financial products, which could disrupt traditional banking relationships."
+  }
+]
