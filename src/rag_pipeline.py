@@ -1,8 +1,6 @@
 # src/rag_pipeline.py
 """
-Minimal RAG pipeline: ingest docs into Chroma, retrieve top-k chunks,
-generate an answer with Ollama. Deliberately simple — the point of this
-project is the monitoring layer on top, not a fancy retriever.
+inject into chroma -> retive(top k) -> ans using ollama
 """
 import ollama
 import chromadb
