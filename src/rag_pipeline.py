@@ -112,7 +112,8 @@ def run_query(query: str, collection):
 
 if __name__ == "__main__":
     # Quick smoke test — put a few .txt files in data/corpus first
-    collection = build_index()
+    collection = build_index()  #for first time use.
+  #  collection = get_collection() #for reuse.
     result = run_query("What are JPMorgan Chase's main business segments?", collection)
     print("\nQ:", result["question"])
     print("A:", result["answer"])
