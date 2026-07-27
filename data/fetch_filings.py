@@ -8,11 +8,12 @@ HEADERS = {"User-Agent": "Kaarnika A kaarnika@example.com"}
 CIK = "0000019617"  # JPMorgan Chase
 BASE = "https://data.sec.gov"
 
-def get_filing_list(cik: str = CIK):
-    url = f"{BASE}/submissions/CIK{cik}.json"
-    resp = requests.get(url, headers=HEADERS)
-    resp.raise_for_status()
-    return resp.json()
+#Can be used to find archive dynamically, but here we focus on a specific file for demo purpose
+# def get_filing_list(cik: str = CIK):
+#     url = f"{BASE}/submissions/CIK{cik}.json"
+#     resp = requests.get(url, headers=HEADERS)
+#     resp.raise_for_status()
+#     return resp.json()
 
 def get_archive_filings(archive_filename: str):
     """Older filings live in separate paginated archive files, not in 'recent'."""
