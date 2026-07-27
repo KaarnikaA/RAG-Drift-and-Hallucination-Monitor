@@ -1,6 +1,7 @@
 # src/rag_pipeline.py
 """
 inject into chroma -> retive(top k) -> ans using ollama
+The test question is embedded and the Q,A, and the context dos are printed.
 """
 import ollama
 import chromadb
