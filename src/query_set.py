@@ -15,7 +15,7 @@ def load_query_set(path: Path = QUERY_SET_PATH) -> list[dict]:
     with open(path, "r", encoding="utf-8") as f:
         data = json.load(f)
 
-    # Basic sanity check now, rather than a confusing KeyError deep in RAGAS later
+    # sanity check - basic
     required_keys = {"id", "question", "ground_truth"}
     for item in data:
         missing = required_keys - item.keys()
