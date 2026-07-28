@@ -17,9 +17,11 @@ from ragas import evaluate, RunConfig
 from config import METRICS_DB_PATH, OLLAMA_MODEL, EMBEDDING_MODEL
 
 METRIC_MAP = {
+   # "faithfulness": faithfulness,
+   # "answer_relevancy": answer_relevancy,
+   # "context_precision": context_precision,
     "context_recall": context_recall,
 }
-
 
 
 _ragas_llm = LangchainLLMWrapper(
