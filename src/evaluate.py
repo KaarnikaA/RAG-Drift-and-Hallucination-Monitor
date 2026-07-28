@@ -1,10 +1,8 @@
 """
-Scores a RAG turn with RAGAS and logs the result, timestamped, to a
+scores and evaluate the RAG(RAGAS) and logs the result, timestamped, to a
 local SQLite metrics store.
-
-Configured to use the LOCAL Ollama models for RAGAS's internal judging
-and embedding steps, instead of RAGAS's OpenAI default — keeps this
-fully offline and free, consistent with the rest of the pipeline.
+used LOCAL Ollama models for RAGAS's internal judging
+and embedding steps(OpenAI default)
 """
 import sqlite3
 import json
@@ -19,18 +17,10 @@ from ragas import evaluate, RunConfig
 from config import METRICS_DB_PATH, OLLAMA_MODEL, EMBEDDING_MODEL
 
 METRIC_MAP = {
-  #  "faithfulness": faithfulness,
-  #  "answer_relevancy": answer_relevancy,
     "context_recall": context_recall,
 }
 
 
-# Wrap local Ollama models so RAGAS's metrics use them instead of OpenAI.
-# faithfulness/context_precision/context_recall need an LLM to judge;
-# answer_relevancy additionally needs an embedding model to compare
-# the generated answer against the question semantically.
-# _ragas_llm = LangchainLLMWrapper(ChatOllama(model=OLLAMA_MODEL))
-# _ragas_embeddings = LangchainEmbeddingsWrapper(OllamaEmbeddings(model=EMBEDDING_MODEL))
 
 _ragas_llm = LangchainLLMWrapper(
     ChatOllama(model=OLLAMA_MODEL, keep_alive="10m", timeout=180, temperature=0.0)
@@ -83,21 +73,6 @@ def score_turn(turn: dict, ground_truth: str, metric_names: list[str] = None):
     result = evaluate(dataset, metrics=metrics, run_config=run_config)
     return {name: result[name][0] for name in metric_names}
 
-# def score_turn(turn: dict, ground_truth: str, metric_names: list[str] = None):
-#     """
-#     turn: {"question": str, "contexts": list[str], "answer": str}
-#     ground_truth: reference answer, required for context_recall/precision
-#     """
-#     metric_names = metric_names or list(METRIC_MAP.keys())
-#     dataset = Dataset.from_dict({
-#         "question": [turn["question"]],
-#         "answer": [turn["answer"]],
-#         "contexts": [turn["contexts"]],
-#         "ground_truth": [ground_truth],
-#     })
-#     metrics = _configured_metrics(metric_names)
-#     result = evaluate(dataset, metrics=metrics)
-#     return {name: result[name][0] for name in metric_names}
 
 
 def log_turn(conn, turn: dict, scores: dict, batch_label: str = "baseline"):
