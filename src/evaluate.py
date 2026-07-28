@@ -100,6 +100,7 @@ def log_turn(conn, turn: dict, scores: dict, batch_label: str = "baseline"):
 
 if __name__ == "__main__":
     conn = init_db()
+   #sample fake test
     fake_turn = {
         "question": "What is this corpus about?",
         "contexts": ["This corpus is a collection of notes on distributed systems."],
