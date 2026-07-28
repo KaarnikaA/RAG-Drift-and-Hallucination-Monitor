@@ -1,8 +1,6 @@
 """
 Loads the static ground-truth query set used for RAGAS scoring
-(Step 5) and drift comparison (Step 7). Keeping this as a small
-loader (rather than inlining JSON parsing everywhere) means Step 5's
-batch runner and any future ad-hoc scripts share one source of truth.
+(Step 5) and drift comparison (Step 7).
 """
 import json
 from pathlib import Path
