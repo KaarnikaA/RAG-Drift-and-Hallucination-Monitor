@@ -1,13 +1,4 @@
 """
-Interactive chat loop for the RAG pipeline.
-
-Wraps run_query() so you can converse turn-by-turn instead of running
-one hardcoded query per script execution.
-
-Baseline and drift corpora are kept as SEPARATE persisted Chroma
-collections (rag_docs_baseline / rag_docs_drift), so switching between
-them is instant after the first build — no re-embedding needed.
-
 Usage:
     python chat.py            # uses baseline corpus (default)
     python chat.py --drift    # uses drift corpus instead
