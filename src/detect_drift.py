@@ -49,7 +49,9 @@ def main():
     # DataDefinition describing which columns are numerical.
     data_def = DataDefinition(numerical_columns=["context_recall"])
 
+    #baseline
     reference = Dataset.from_pandas(baseline_df[["context_recall"]], data_definition=data_def)
+    #drift
     current = Dataset.from_pandas(drift_df[["context_recall"]], data_definition=data_def)
 
     report = Report([DataDriftPreset()])
