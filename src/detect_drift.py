@@ -1,9 +1,6 @@
 """
 Loads two batches from metrics.db by label and runs Evidently's
-data drift detection on the context_recall column (the only metric
-currently reliable with the local llama3.2:3b judge — faithfulness
-and answer_relevancy are deferred until a stronger judge model is
-swapped in).
+data drift detection on the context_recall column.
 
 Usage:
     python detect_drift.py --baseline baseline_llama3.2-3b_v2 --drift drift_llama3.2-3b_v2
